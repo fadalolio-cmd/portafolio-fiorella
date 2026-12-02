@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiorella Alfaro | Projects</title>
+<meta name="description" content="Selected projects by Fiorella Alfaro, graphic and web designer based in Costa Rica: web design, UX/UI, branding and social media.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f5ebe1;
+    --bg-soft:#f9f6f1;
+    --line:#eadccd;
+    --accent:#c27a62;
+    --accent-dark:#b46d56;
+    --accent-band:#cf8f75;
+    --ink:#2a2a2a;
+    --sans:'Helvetica Neue',Helvetica,'Inter',Arial,sans-serif;
+    --serif:'Playfair Display',Georgia,serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:90px}
+  body{font-family:var(--sans);color:var(--ink);background:var(--bg-soft);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .top{position:sticky;top:0;z-index:50;background:var(--bg);transition:box-shadow .3s}
+  .top.stuck{box-shadow:0 6px 24px rgba(120,80,60,.12)}
+  .top .in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:108px;padding:0 28px}
+  .brand{font-family:var(--serif);color:var(--accent);line-height:1;font-size:30px;font-weight:400;display:inline-block}
+  .brand span{display:block}
+  .brand span+span{padding-left:22px}
+  nav.main{display:flex;gap:56px}
+  nav.main a{font-size:15px;letter-spacing:.27em;text-transform:uppercase;color:#000;padding:8px 0 10px;border-bottom:1px solid transparent;transition:border-color .25s,color .25s;font-weight:400}
+  nav.main a.on{border-color:var(--accent)}
+  nav.main a:hover{color:var(--accent)}
+  .icons{justify-self:end;display:flex;gap:16px}
+  .ico{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--accent);color:var(--accent);transition:.25s}
+  .ico:hover{background:var(--accent);color:#fff}
+  .ico svg{width:19px;height:19px}
+  .hero{position:relative;background:var(--bg);padding:72px 0 120px;overflow:hidden}
+  .hero .grid-lines{position:absolute;inset:0;max-width:1180px;margin:0 auto;pointer-events:none}
+  .hero .grid-lines i{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
+  .hero .grid-lines i:nth-child(1){left:12%}.hero .grid-lines i:nth-child(2){left:42%}.hero .grid-lines i:nth-child(3){left:72%}
+  .wm{position:absolute;left:50%;top:50%;transform:translate(-50%,-52%);font-weight:700;font-size:clamp(120px,22vw,300px);line-height:.82;letter-spacing:-.02em;color:#ecdfd1;text-align:left;white-space:nowrap;user-select:none;pointer-events:none}
+  .hero .txt{position:relative;width:min(1180px,100% - 56px);margin:0 auto;padding:40px 0 0 6%}
+  .hero h1{font-weight:700;font-size:clamp(58px,10vw,128px);line-height:.98;letter-spacing:-.025em;color:#222}
+  .hero h1 .dot{display:inline-block;width:.17em;height:.17em;border-radius:50%;background:var(--accent);margin-left:.08em}
+  .projects{padding:72px 0 40px}
+  .wrap{width:min(1080px,100% - 56px);margin:0 auto}
+  .projects h2.title{font-weight:600;font-size:40px;line-height:1.1;margin-bottom:56px;letter-spacing:-.01em}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:72px 44px}
+  .card{display:flex;flex-direction:column;gap:20px}
+  .card .pic{display:block;text-decoration:none;width:100%;aspect-ratio:7/5;border:0;border-radius:20px;overflow:hidden;background:#e9dfd3;cursor:pointer;padding:0;box-shadow:0 10px 34px rgba(120,80,60,.10);transition:box-shadow .4s,transform .4s}
+  .card .pic img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+  .card:hover .pic{box-shadow:0 18px 44px rgba(120,80,60,.2)}
+  .card:hover .pic img{transform:scale(1.045)}
+  .card h3{font-weight:600;font-size:35px;line-height:1.1;color:var(--accent);letter-spacing:-.005em}
+  .card .tags{font-weight:600;font-size:22px;line-height:1.2;color:var(--ink)}
+  .card p.desc{font-size:17px;color:#111;max-width:34em}
+  .pill{align-self:flex-start;display:inline-flex;align-items:center;gap:14px;margin-top:6px;padding:17px 44px;border:1.5px solid var(--accent);border-radius:50px;background:transparent;color:var(--accent);font-weight:500;font-size:18px;cursor:pointer;transition:.3s}
+  .pill svg{width:20px;height:20px;transition:transform .3s}
+  .pill:hover{background:var(--accent);color:#fff}
+  .pill:hover svg{transform:translateX(4px)}
+  .about{padding:100px 0 110px}
+  .about .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:72px;align-items:start}
+  .about h2{font-weight:700;font-size:clamp(44px,6vw,76px);line-height:1;letter-spacing:-.02em}
+  .about h2 .dot{display:inline-block;width:.17em;height:.17em;border-radius:50%;background:var(--accent);margin-left:.06em}
+  .about .lead{font-size:clamp(22px,2.6vw,28px);font-weight:500;line-height:1.35;margin-bottom:22px}
+  .about p{color:#3d3d3d;margin-bottom:18px;max-width:56ch}
+  .about .worked{margin-top:30px}
+  .about .worked h4{font-size:15px;letter-spacing:.27em;text-transform:uppercase;font-weight:400;color:var(--accent);margin-bottom:14px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chips span{padding:9px 20px;border:1.5px solid var(--accent);border-radius:50px;color:var(--accent);font-weight:500;font-size:15.5px}
+  .contact{position:relative;background:var(--bg);padding:120px 0;overflow:hidden}
+  .contact .grid-lines{position:absolute;inset:0;max-width:1180px;margin:0 auto}
+  .contact .grid-lines i{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
+  .contact .grid-lines i:nth-child(1){left:12%}.contact .grid-lines i:nth-child(2){left:42%}.contact .grid-lines i:nth-child(3){left:72%}
+  .contact .row{position:relative;width:min(1080px,100% - 56px);margin:0 auto;padding-left:6%;display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}
+  .contact h2{font-weight:700;font-size:clamp(48px,8vw,92px);line-height:.98;letter-spacing:-.025em;color:#161616}
+  .contact h2 .dot{display:inline-block;width:.17em;height:.17em;border-radius:50%;background:var(--accent);margin-left:.1em}
+  .contact .pill{margin:0;padding:15px 34px;font-size:18px;background:transparent}
+  .band{background:#c07d63;color:#fff;text-align:center;padding:22px 16px;font-size:15px;letter-spacing:.27em;text-transform:uppercase}
+  .band a:hover{opacity:.8}
+  .band.lt{background:var(--accent-band);padding:26px 16px;font-size:13.5px}
+  .rv{opacity:0;transform:translateY(34px);filter:blur(8px);transition:opacity .9s,transform .9s,filter .9s}
+  .rv.in{opacity:1;transform:none;filter:none}
+  @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;filter:none;transition:none}html{scroll-behavior:auto}}
+  @media (max-width:900px){
+    .top .in{grid-template-columns:auto 1fr;height:84px;padding:0 20px}
+    .brand{font-size:25px}.brand span+span{padding-left:16px}
+    nav.main{display:none}
+    .icons{gap:10px}.ico{width:38px;height:38px}
+    .hero{padding:44px 0 80px}.hero .txt{padding-left:0}
+    .cards{grid-template-columns:1fr;gap:56px}
+    .about .wrap{grid-template-columns:1fr;gap:30px}
+    .contact{padding:80px 0}.contact .row{padding-left:0}
+    .card h3{font-size:30px}.card .tags{font-size:19px}
+  }
+  .mnav{display:flex;gap:22px;justify-content:center;background:var(--bg);padding:10px 12px 14px;border-top:1px solid var(--line)}
+  .mnav a{font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding-bottom:4px;border-bottom:1px solid transparent}
+  .mnav a.on{border-color:var(--accent)}
+  @media (min-width:901px){.mnav{display:none}}
+</style>
+<link rel="icon" type="image/png" href="https://miiles.app/app-icon-512.png"></head>
+<body>
+
+<div class="top" id="top">
+  <div class="in">
+    <a class="brand" href="#home" aria-label="Fiorella Alfaro"><span>Fiorella</span><span>Alfaro</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#projects" class="on">Projects</a>
+      <a href="#about">About Me</a>
+      <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+    <div class="icons">
+      <a class="ico" href="mailto:fadalolio@gmail.com" aria-label="Email me">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l7 3 3 7L21 3Z"/><path d="m10 13.5 4-4"/></svg>
+      </a>
+    </div>
+  </div>
+  <nav class="mnav" aria-label="Mobile">
+    <a href="#projects" class="on">Projects</a>
+    <a href="#about">About Me</a>
+    <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+  </nav>
+</div>
+
+<header class="hero" id="home">
+  <div class="grid-lines"><i></i><i></i><i></i></div>
+  <div class="wm" aria-hidden="true">PORT<br>FOLIO</div>
+  <div class="txt">
+    <h1>Take a<br>look<span class="dot"></span></h1>
+  </div>
+</header>
+
+<main class="projects" id="projects">
+  <div class="wrap">
+    <h2 class="title rv">Selected Projects</h2>
+    <div class="cards">
+
+      <article class="card rv">
+        <a class="pic" href="https://www.figma.com/design/UeHlX1C4Ve8wZI0ymsxayl/ATRIA?node-id=0-1&amp;t=pPOAutrFPvvrv8DW-1" target="_blank" rel="noopener" aria-label="View ATRIA project"><img src="img/atria-hero.jpg" alt="ATRIA residential project website" loading="lazy"></a>
+        <h3>ATRIA</h3>
+        <p class="tags">Web Design, UX/UI</p>
+        <p class="desc">Designed a website for a residential development in Santa Ana, with apartment models, amenities, a location map and a gallery. Client: GTU.</p>
+        <a class="pill" href="https://www.figma.com/design/UeHlX1C4Ve8wZI0ymsxayl/ATRIA?node-id=0-1&amp;t=pPOAutrFPvvrv8DW-1" target="_blank" rel="noopener">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      </article>
+
+      <article class="card rv">
+        <a class="pic" href="https://www.figma.com/design/tPWWKIZae2NVRPRLTbnfQb/BNI?node-id=0-1&amp;t=mkktqT0ENieb4U8d-1" target="_blank" rel="noopener" aria-label="View BNI Costa Rica project"><img src="img/bni-hero.jpg" alt="BNI Costa Rica landing page" loading="lazy"></a>
+        <h3>BNI Costa Rica</h3>
+        <p class="tags">Landing Page, UX/UI</p>
+        <p class="desc">Created a conversion-focused landing page that explains the referral system and qualifies visitors before they schedule a visit.</p>
+        <a class="pill" href="https://www.figma.com/design/tPWWKIZae2NVRPRLTbnfQb/BNI?node-id=0-1&amp;t=mkktqT0ENieb4U8d-1" target="_blank" rel="noopener">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      </article>
+
+      <article class="card rv">
+        <a class="pic" href="https://www.figma.com/design/Luz6W7rnp0HbPkF3vLpcUm/Landing-Essenza?node-id=0-1&amp;t=Gei7hQi7C5MaJAtt-1" target="_blank" rel="noopener" aria-label="View Essenza project"><img src="img/essenza-hero.jpg" alt="Essenza landing page" loading="lazy"></a>
+        <h3>Essenza</h3>
+        <p class="tags">Landing Page, Web Design</p>
+        <p class="desc">Designed a landing page for a custom kitchen and furniture brand inspired by Italian design, with product lines, partners and a contact form.</p>
+        <a class="pill" href="https://www.figma.com/design/Luz6W7rnp0HbPkF3vLpcUm/Landing-Essenza?node-id=0-1&amp;t=Gei7hQi7C5MaJAtt-1" target="_blank" rel="noopener">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      </article>
+
+      <article class="card rv">
+        <a class="pic" href="https://www.figma.com/design/c0hErtprtixnLm3qrWFyxN/SBD?node-id=2114-2&amp;t=aUAwbQ4nmAlq2AO3-1" target="_blank" rel="noopener" aria-label="View Sostenibilidad SBD project"><img src="img/sbd-hero.jpg" alt="SBD sustainability section" loading="lazy"></a>
+        <h3>Sostenibilidad SBD</h3>
+        <p class="tags">Web Design, UX/UI</p>
+        <p class="desc">Designed the sustainability section for Costa Rica's Development Banking System: impact roadmap, financing instruments and reporting.</p>
+        <a class="pill" href="https://www.figma.com/design/c0hErtprtixnLm3qrWFyxN/SBD?node-id=2114-2&amp;t=aUAwbQ4nmAlq2AO3-1" target="_blank" rel="noopener">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      </article>
+
+      <article class="card rv">
+        <a class="pic" href="https://www.figma.com/design/UjptMNI4teKNJqki1oS4cT/VitalTech?node-id=0-1&amp;t=j3EUeCPGno2RbIOW-1" target="_blank" rel="noopener" aria-label="View VitalTech project"><img src="img/vitaltech-hero.jpg" alt="VitalTech website" loading="lazy"></a>
+        <h3>VitalTech</h3>
+        <p class="tags">Web Design, UX/UI</p>
+        <p class="desc">Designed a website for quoting laboratory equipment, furniture and supplies, with step-by-step processes and request forms by solution type.</p>
+        <a class="pill" href="https://www.figma.com/design/UjptMNI4teKNJqki1oS4cT/VitalTech?node-id=0-1&amp;t=j3EUeCPGno2RbIOW-1" target="_blank" rel="noopener">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      </article>
+
+      <article class="card rv">
+        <a class="pic" href="https://www.figma.com/design/4MctaXv4ETFPmiPTBtW3I0/TI-Cloud-Website?node-id=66-5&amp;t=2zKlomJzBjeq0moO-1" target="_blank" rel="noopener" aria-label="View TI Cloud project"><img src="img/ticloud-hero.jpg" alt="TI Cloud website" loading="lazy"></a>
+        <h3>TI Cloud</h3>
+        <p class="tags">Web Design, UX/UI</p>
+        <p class="desc">Designed a website for an IT infrastructure and dedicated connectivity provider, presenting its Liberty, security and consulting services.</p>
+        <a class="pill" href="https://www.figma.com/design/4MctaXv4ETFPmiPTBtW3I0/TI-Cloud-Website?node-id=66-5&amp;t=2zKlomJzBjeq0moO-1" target="_blank" rel="noopener">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      </article>
+
+    </div>
+  </div>
+</main>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2 class="rv">About<br>Me<span class="dot"></span></h2>
+    <div class="rv">
+      <p class="lead">Graphic and web designer with 4 years of experience, combining visual design with digital marketing strategy.</p>
+      <p>I work with advertising agencies, direct clients and large companies, managing social media content, designing UX/UI websites and developing brand identities. Currently at Pixel CR, based in Alajuela, Costa Rica.</p>
+      <div class="worked">
+        <h4>Worked with</h4>
+        <div class="chips"><span>GTU</span><span>CIEMI</span><span>UACA</span><span>Grupo Diasa</span><span>MCW</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="grid-lines"><i></i><i></i><i></i></div>
+  <div class="row rv">
+    <h2>Let's work<br>together<span class="dot"></span></h2>
+    <a class="pill" href="mailto:fadalolio@gmail.com">Email me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l7 3 3 7L21 3Z"/><path d="m10 13.5 4-4"/></svg></a>
+  </div>
+</section>
+<div class="band"><a href="resume.pdf" target="_blank" rel="noopener">Resume</a></div>
+<div class="band lt">© 2026 Fiorella Alfaro · fadalolio@gmail.com</div>
+
+<script>
+(function(){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  var top=document.getElementById('top');
+  function onScroll(){top.classList.toggle('stuck',window.scrollY>10)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var links=[].slice.call(document.querySelectorAll('nav.main a, .mnav a')).filter(function(a){return a.getAttribute('href').charAt(0)==='#'});
+  var secs=['projects','about'].map(function(id){return document.getElementById(id)});
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}
+  })},{rootMargin:'-40% 0px -50% 0px'});
+  secs.forEach(function(s){so.observe(s)});
+})();
+</script>
+</body>
+</html>
