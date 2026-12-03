@@ -31,8 +31,9 @@
   .top.stuck{box-shadow:0 6px 24px rgba(69,6,6,.25)}
   .top .in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:108px;padding:0 28px}
   .brand{font-family:var(--sans);color:var(--light);line-height:.95;font-size:30px;font-weight:800;letter-spacing:-.01em;display:inline-block}
-  .brand span{display:block}
-  .brand span+span{padding-left:0}
+  .brand{white-space:nowrap}
+  .brand span{display:inline}
+  .brand span+span{padding-left:0;margin-left:.28em}
   nav.main{display:flex;gap:56px}
   nav.main a{font-size:14px;letter-spacing:.27em;text-transform:uppercase;color:var(--light);padding:8px 0 10px;border-bottom:1px solid transparent;transition:border-color .25s,color .25s;font-weight:400}
   nav.main a.on{border-color:var(--light)}
