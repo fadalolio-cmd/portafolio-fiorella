@@ -46,7 +46,7 @@
   .hero .grid-lines{position:absolute;inset:0;max-width:1180px;margin:0 auto;pointer-events:none}
   .hero .grid-lines i{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
   .hero .grid-lines i:nth-child(1){left:12%}.hero .grid-lines i:nth-child(2){left:42%}.hero .grid-lines i:nth-child(3){left:72%}
-  .wm{position:absolute;left:50%;top:50%;transform:translate(-50%,-52%);font-weight:700;font-size:clamp(120px,22vw,300px);line-height:.82;letter-spacing:-.02em;color:#ebe7e7;text-align:left;white-space:nowrap;user-select:none;pointer-events:none}
+  .wm{position:absolute;left:50%;top:50%;transform:translate(-50%,-52%);font-weight:700;font-size:clamp(60px,14.5vw,210px);line-height:.85;letter-spacing:-.02em;color:#ebe7e7;text-align:left;white-space:nowrap;user-select:none;pointer-events:none}
   .hero .txt{position:relative;width:min(1180px,100% - 56px);margin:0 auto;padding:40px 0 0 6%}
   .hero h1{font-weight:800;font-size:clamp(52px,9vw,118px);line-height:.95;letter-spacing:-.02em;color:#222}
   .hero h1 .script{display:block;font-family:var(--script);font-weight:400;letter-spacing:0;color:var(--accent);font-size:1.9em;line-height:1;margin:-.08em 0 0 .3em}
@@ -75,8 +75,9 @@
   .about p{color:#3d3d3d;margin-bottom:18px;max-width:56ch}
   .about .worked{margin-top:30px}
   .about .worked h4{font-size:15px;letter-spacing:.27em;text-transform:uppercase;font-weight:400;color:var(--accent);margin-bottom:14px}
-  .chips{display:flex;flex-wrap:wrap;gap:10px}
-  .chips span{padding:9px 20px;border:1.5px solid var(--accent);border-radius:50px;color:var(--accent);font-weight:500;font-size:15.5px}
+  .chips{display:grid;grid-template-columns:repeat(2,1fr);column-gap:36px;border-bottom:1px solid var(--line)}
+  .chips span{display:flex;align-items:center;gap:12px;padding:14px 0;border-top:1px solid var(--line);color:#222;font-weight:600;font-size:16px;letter-spacing:.01em}
+  .chips span::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
   .contact{position:relative;background:var(--bg);padding:120px 0;overflow:hidden}
   .contact .grid-lines{position:absolute;inset:0;max-width:1180px;margin:0 auto}
   .contact .grid-lines i{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
@@ -97,7 +98,7 @@
     nav.main{display:none}
     .icons{gap:10px}.ico{width:38px;height:38px}
     .hero{padding:44px 0 80px}.hero .txt{padding-left:0}
-    .wm{font-size:24vw}
+    .wm{font-size:15vw}
     .cards{grid-template-columns:1fr;gap:56px}
     .about .wrap{grid-template-columns:1fr;gap:30px}
     .contact{padding:80px 0}.contact .row{padding-left:0}
@@ -152,7 +153,7 @@
 
 <header class="hero" id="home">
   <div class="grid-lines"><i></i><i></i><i></i></div>
-  <div class="wm" aria-hidden="true">FIO<br>ALFARO</div>
+  <div class="wm" aria-hidden="true">FIORELLA<br>ALFARO</div>
   <div class="txt">
     <h1>Creative<span class="script">portfolio</span></h1>
   </div>
