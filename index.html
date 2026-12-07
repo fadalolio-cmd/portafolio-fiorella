@@ -107,7 +107,25 @@
   .mnav a.on{border-color:var(--light)}
   @media (min-width:901px){.mnav{display:none}}
 </style>
-<link rel="icon" type="image/png" href="https://miiles.app/app-icon-512.png"></head>
+<link rel="icon" type="image/png" href="https://miiles.app/app-icon-512.png"><style>
+  .ab{padding:70px 0 100px}
+  .ab-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+  .ab-photo{border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:#e8e6e6;box-shadow:0 14px 40px rgba(69,6,6,.14);position:sticky;top:140px}
+  .ab-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
+  .ab .ab-title{font-weight:800;font-size:clamp(52px,8vw,100px);line-height:.95;letter-spacing:-.02em;color:#222;margin-bottom:34px}
+  .ab .ab-title .script{font-family:var(--script);font-weight:400;letter-spacing:0;color:var(--accent);font-size:1.1em;margin-left:.12em}
+  .ab .intro{font-size:clamp(21px,2.4vw,26px);font-weight:500;line-height:1.4;color:#2a2a2a;margin-bottom:24px}
+  .ab p{color:#3d3d3d;margin-bottom:18px;max-width:60ch}
+  .ab .motto{font-family:var(--script);color:var(--accent);font-size:clamp(40px,5vw,58px);line-height:1.15;margin:30px 0 8px}
+  .ab .worked{margin-top:38px}
+  .ab .worked h4{font-size:15px;letter-spacing:.27em;text-transform:uppercase;font-weight:400;color:var(--accent);margin-bottom:14px}
+  .ab-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+  .ab-actions .pill{margin:0}
+  .pill.solid{background:var(--accent);color:var(--light)}
+  .pill.solid:hover{background:var(--accent-dark)}
+  @media (max-width:900px){.ab-grid{grid-template-columns:1fr;gap:40px}.ab-photo{position:static;max-width:460px}}
+</style>
+</head>
 <body>
 
 <div class="top" id="top">
@@ -115,7 +133,7 @@
     <a class="brand" href="#home" aria-label="Fiorella Alfaro"><span>Fiorella</span><span>Alfaro</span></a>
     <nav class="main" aria-label="Main">
       <a href="#projects" class="on">Projects</a>
-      <a href="about.html">About Me</a>
+      <a href="#about">About Me</a>
       <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
     </nav>
     <div class="icons">
@@ -126,7 +144,7 @@
   </div>
   <nav class="mnav" aria-label="Mobile">
     <a href="#projects" class="on">Projects</a>
-    <a href="about.html">About Me</a>
+    <a href="#about">About Me</a>
     <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
   </nav>
 </div>
@@ -212,17 +230,25 @@
   </div>
 </main>
 
-<section class="about" id="about">
-  <div class="wrap">
-    <h2 class="rv">About<br>Me<span class="dot"></span></h2>
-    <div class="rv">
-      <p class="lead">Graphic and web designer with 4 years of experience, combining visual design with digital marketing strategy.</p>
-      <p>I work with advertising agencies, direct clients and large companies, managing social media content, designing UX/UI websites and developing brand identities. Currently at Pixel CR, based in Alajuela, Costa Rica.</p>
-      <div class="worked">
+<section class="ab" id="about">
+  <div class="wrap ab-grid">
+    <div class="ab-photo rv"><img src="aboutmeFio.png" alt="Fiorella Alfaro, graphic designer"></div>
+    <div>
+      <h2 class="rv ab-title">About<span class="script">me</span></h2>
+      <p class="intro rv">I’m Fiorella, a graphic designer with experience in advertising, digital marketing, and visual communication.</p>
+      <p class="rv">My work focuses on creating visual experiences that combine creativity, strategy, and functionality. I have experience in branding, visual identity, advertising campaigns, social media content, web design, and print design.</p>
+      <p class="rv">I enjoy exploring new ideas, transforming concepts into meaningful visual solutions, and bringing projects to life through thoughtful design.</p>
+      <p class="rv">I’m a creative, adaptable, and detail-oriented person who values continuous learning, collaboration, and new challenges.</p>
+      <p class="motto rv">Always curious.<br>Always creating.</p>
+      <div class="worked rv">
         <h4>Worked with</h4>
         <div class="chips"><span>GTU</span><span>CIEMI</span><span>UACA</span><span>Donde Rochi</span><span>Carvajal Auditores</span><span>Prysmian</span><span>Funeraria del Magisterio</span><span>VitalTech</span></div>
       </div>
-      <a class="pill" href="about.html" style="margin-top:34px">More about me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <div class="ab-actions rv">
+        <a class="pill solid" href="#projects">See my projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+        <a class="pill" href="resume.pdf" target="_blank" rel="noopener">Resume <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+        <a class="pill" href="mailto:fadalolio@gmail.com">Email me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      </div>
     </div>
   </div>
 </section>
